@@ -1,2 +1,3 @@
-# Project-Pribadi
-Ini dibuat atas hasil kegabutan semasa liburan nataru
+# Project Liburan Nataru
+
+Dokumentasi proyek untuk merencanakan liburan Natal dan Tahun Baru (Nataru).
